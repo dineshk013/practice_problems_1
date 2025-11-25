@@ -1,0 +1,3 @@
+message=Hello from Remote Git Config!
+app.name=User Service
+app.version=1.0.0
